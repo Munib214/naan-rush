@@ -43,3 +43,8 @@ local.properties
 # Test related
 *.testresult
 *.testmeta
+
+# Development artifacts
+Assets/Screenshots/
+Assets/Scenes/test/
+Assets/TextMesh Pro/Documentation/
