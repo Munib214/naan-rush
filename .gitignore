@@ -1,0 +1,45 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Visual Studio / IDE
+.vs/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.userprefs
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.DotSettings.user
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Unity cache
+*.preset.cache
+
+# Gradle (Android build)
+Temp/
+*.gradle
+local.properties
+*.apk
+*.aab
+
+# Test related
+*.testresult
+*.testmeta
